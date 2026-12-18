@@ -1,62 +1,15 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-matrix-doraemon.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-matrix-doraemon-light.svg" />
-    <img src="./assets/hero-matrix-doraemon-light.svg" width="100%" alt="elijah7x — Matrix x Doraemon 4D Pocket Profile" />
-  </picture>
-</p>
+<picture>
+  <source media='(prefers-color-scheme: dark)' srcset='./assets/doraemon-ascii-dark.svg' />
+  <source media='(prefers-color-scheme: light)' srcset='./assets/doraemon-ascii-light.svg' />
+  <img src='./assets/doraemon-ascii-light.svg' width='100%' alt='elijah7x - Monochrome ASCII Doraemon' />
+</picture>
 
-<p align="center">
-  <sub><code>[ 01 // FROM THE 4D POCKET · PINNED GADGETS ]</code></sub>
-</p>
+I'm **Elijah**, a Product Manager focused on user behavior, product interaction, and where software is heading, building products of genuine value with restrained design. Under my independent software label [Hushwood](https://hushwood.io), I make small, well-crafted tools with Swift, TypeScript & CSS, currently led by **Tivano** and **Token Taken**. <!-- PROFILE:STATS:START -->74 stars, 10 forks across public projects<!-- PROFILE:STATS:END -->.
 
-<p align="center">
-  <a href="https://github.com/elijah7x/tivano"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gadget-tivano.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/gadget-tivano-light.svg" /><img src="./assets/gadget-tivano-light.svg" width="32%" alt="Tivano" /></picture></a>&nbsp;<a href="https://github.com/elijah7x/token-taken"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gadget-token-taken.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/gadget-token-taken-light.svg" /><img src="./assets/gadget-token-taken-light.svg" width="32%" alt="token-taken" /></picture></a>&nbsp;<a href="https://github.com/elijah7x/theme-h2os"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/gadget-h2os.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/gadget-h2os-light.svg" /><img src="./assets/gadget-h2os-light.svg" width="32%" alt="theme-h2os" /></picture></a>
-</p>
+My apps: [Tivano](https://github.com/elijah7x/tivano) is a native macOS workspace for coding agents, [Token Taken](https://github.com/elijah7x/token-taken) tracks token usage in a minimal macOS Liquid Glass dashboard, [Turna](https://github.com/elijah7x/turna) switches Claude, Codex, and Antigravity quotas from the menu bar, and [Tivano Windows](https://github.com/elijah7x/tivano-windows) brings Tivano to Windows. For Obsidian, I maintain three minimalist themes: [Opendian](https://github.com/elijah7x/theme-opendian), [H2 OS](https://github.com/elijah7x/theme-h2os), and [Folio](https://github.com/elijah7x/theme-folio).
 
-<p align="center">
-  <sub><code>[ 02 // MATRIX TELEMETRY ]</code></sub>
-</p>
+<!-- PROFILE:TABLE:START -->
+<table width="100%"><thead><tr><th align="left" width="50%">Latest Releases</th><th align="left" width="50%">Recently Updated</th></tr></thead><tbody><tr><td valign="top">· <a href="https://github.com/elijah7x/tivano/releases/tag/v3.4.1">tivano v3.4.1</a> - 2026-12-17<br />· <a href="https://github.com/elijah7x/turna/releases/tag/v0.3.1">turna v0.3.1</a> - 2026-12-17<br />· <a href="https://github.com/elijah7x/token-taken/releases/tag/v1.0.0">token-taken v1.0.0</a> - 2026-12-16<br />· <a href="https://github.com/elijah7x/theme-opendian/releases/tag/2.0.1">theme-opendian 2.0.1</a> - 2026-10-25<br />· <a href="https://github.com/elijah7x/theme-h2os/releases/tag/2.2.2">theme-h2os 2.2.2</a> - 2026-10-23<br />· <a href="https://github.com/elijah7x/theme-folio/releases/tag/1.4.10">theme-folio 1.4.10</a> - 2026-10-17</td><td valign="top">· <a href="https://github.com/elijah7x/tivano-windows">tivano-windows</a> <code>TypeScript</code> - 2026-12-18<br />· <a href="https://github.com/elijah7x/tivano">tivano</a> <code>Swift</code> - 2026-12-17<br />· <a href="https://github.com/elijah7x/turna">turna</a> <code>Swift</code> - 2026-12-17<br />· <a href="https://github.com/elijah7x/token-taken">token-taken</a> <code>Swift</code> - 2026-12-16<br />· <a href="https://github.com/elijah7x/theme-opendian">theme-opendian</a> <code>CSS</code> - 2026-12-01<br />· <a href="https://github.com/elijah7x/theme-h2os">theme-h2os</a> <code>CSS</code> - 2026-12-01</td></tr></tbody></table>
+<!-- PROFILE:TABLE:END -->
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/matrix-telemetry.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/matrix-telemetry-light.svg" />
-    <img src="./assets/matrix-telemetry-light.svg" width="100%" alt="4D Pocket Matrix Telemetry" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub><code>[ 03 // CONTRIBUTION SNAKE ]</code></sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elijah7x/elijah7x/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elijah7x/elijah7x/output/github-contribution-grid-snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/elijah7x/elijah7x/output/github-contribution-grid-snake-light.svg" width="100%" alt="Matrix Contribution Snake" />
-  </picture>
-</p>
-
-<p align="center">
-  <sub><code>[ 04 // MORE IN THE POCKET ]</code></sub>
-</p>
-
-<div align="center">
-
-| Gadget | Stack | Summary |
-| :--- | :--- | :--- |
-| [`elijah7x/theme-opendian`](https://github.com/elijah7x/theme-opendian) | `CSS` | Monospace developer-documentation Obsidian theme (Light & Dark) |
-| [`elijah7x/theme-folio`](https://github.com/elijah7x/theme-folio) | `CSS` | Warm-toned editorial Obsidian theme for long-form writing |
-| [`elijah7x/omp-worker-mcp`](https://github.com/elijah7x/omp-worker-mcp) | `JavaScript` | Dispatch Oh My Pi workers via MCP for parallel agent orchestration |
-| [`elijah7x/tivano-windows`](https://github.com/elijah7x/tivano-windows) | `TypeScript` | Electron / React / TypeScript Windows port of Tivano (in development) |
-
-</div>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-time-machine.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-time-machine-light.svg" />
-    <img src="./assets/footer-time-machine-light.svg" width="100%" alt="Time Machine Footer" />
-  </picture>
-</p>
+[elijah.ac.cn](https://elijah.ac.cn) · [hushwood.io](https://hushwood.io) · [@elijah7x](https://x.com/elijah7x) · [elijah77.x@outlook.com](mailto:elijah77.x@outlook.com)

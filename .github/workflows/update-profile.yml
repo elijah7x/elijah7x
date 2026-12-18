@@ -1,4 +1,4 @@
-name: Update Matrix x Doraemon Profile
+name: Update Profile README
 
 on:
   schedule:
@@ -8,15 +8,15 @@ on:
     branches:
       - main
     paths:
-      - 'scripts/**'
+      - 'scripts/update_readme.py'
       - '.github/workflows/update-profile.yml'
 
 permissions:
   contents: write
 
 jobs:
-  telemetry:
-    name: Update 4D Pocket Telemetry
+  update-readme:
+    name: Update Profile README
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -29,40 +29,19 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Generate Matrix Telemetry SVG
+      - name: Update README stats and table
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate_telemetry.py
+        run: python3 scripts/update_readme.py
 
-      - name: Commit and push telemetry SVGs if changed
+      - name: Commit and push README if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain assets/matrix-telemetry.svg assets/matrix-telemetry-light.svg)" ]; then
-            git add assets/matrix-telemetry.svg assets/matrix-telemetry-light.svg
-            git commit -m "chore(telemetry): update 4D pocket matrix telemetry"
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git add README.md
+            git commit -m "chore(readme): update profile stats and project table"
             git push
           else
-            echo "No changes to telemetry SVGs"
+            echo "No changes to README.md"
           fi
-
-  snake:
-    name: Generate Matrix Contribution Snake
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate GitHub contribution snake SVG
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: elijah7x
-          outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=%2300A2FF&color_dots=%230d1912,%23144626,%231e7a3a,%2327b54f,%2339ff14
-            dist/github-contribution-grid-snake-light.svg?palette=github-light&color_snake=%230088E0&color_dots=%23ebedf0,%23bbf7d0,%234ade80,%2316a34a,%2315803d
-
-      - name: Deploy snake SVG to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-          keep_history: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
