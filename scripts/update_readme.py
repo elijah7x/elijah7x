@@ -161,9 +161,10 @@ def build_profile_sections(user: str, repos: list[dict[str, Any]]) -> tuple[str,
         release_url = str(release.get("url") or repo.get("url") or "")
         repo_name = str(repo.get("name") or "")
         tag_name = str(release.get("tagName") or "")
+        date_nb = escape(published_at[:10]).replace("-", "&#8209;")
         release_lines.append(
             f'· <a href="{escape(release_url)}">{escape(repo_name)} {escape(tag_name)}</a>'
-            f" - {escape(published_at[:10])}"
+            f" — {date_nb}"
         )
 
     user_lower = user.lower()
@@ -179,6 +180,7 @@ def build_profile_sections(user: str, repos: list[dict[str, Any]]) -> tuple[str,
         repo_url = str(repo.get("url") or "")
         repo_name = str(repo.get("name") or "")
         pushed_at = str(repo.get("pushedAt") or "")
+        date_nb = escape(pushed_at[:10]).replace("-", "&#8209;")
         primary_lang = repo.get("primaryLanguage")
         lang_name = (
             str(primary_lang.get("name") or "").strip()
@@ -187,22 +189,22 @@ def build_profile_sections(user: str, repos: list[dict[str, Any]]) -> tuple[str,
         )
         if lang_name:
             recent_lines.append(
-                f'· <a href="{escape(repo_url)}">{escape(repo_name)}</a> '
-                f"<code>{escape(lang_name)}</code> - {escape(pushed_at[:10])}"
+                f'· <a href="{escape(repo_url)}">{escape(repo_name)}</a>'
+                f" · {escape(lang_name)} — {date_nb}"
             )
         else:
             recent_lines.append(
                 f'· <a href="{escape(repo_url)}">{escape(repo_name)}</a>'
-                f" - {escape(pushed_at[:10])}"
+                f" — {date_nb}"
             )
 
     releases_cell = "<br />".join(release_lines)
     recent_cell = "<br />".join(recent_lines)
     table_html = (
-        '<table width="100%">'
+        "<table>"
         "<thead><tr>"
-        '<th align="left" width="50%">Latest Releases</th>'
-        '<th align="left" width="50%">Recently Updated</th>'
+        '<th align="left" width="420">Latest Releases</th>'
+        '<th align="left" width="420">Recently Updated</th>'
         "</tr></thead>"
         "<tbody><tr>"
         f'<td valign="top">{releases_cell}</td>'
