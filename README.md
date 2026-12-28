@@ -4,7 +4,7 @@
   <img src='./assets/doraemon-ascii-light.svg' width='100%' alt='elijah7x - Monochrome ASCII Doraemon' />
 </picture>
 
-I'm **Elijah**, a Product Manager focused on user behavior, product interaction, and where software is heading, building products of genuine value with restrained design. Under my independent software label [Hushwood](https://hushwood.io), I make small, well-crafted tools with Swift, TypeScript & CSS, currently led by **Tivano** and **Token Taken**. <!-- PROFILE:STATS:START -->78 stars, 10 forks across public projects<!-- PROFILE:STATS:END -->.
+I'm **Elijah**, a Product Manager focused on user behavior, product interaction, and where software is heading, building products of genuine value with restrained design. Under my independent software label [Hushwood](https://hushwood.io), I make small, well-crafted tools with Swift, TypeScript & CSS, currently led by **Tivano** and **Token Taken**. <!-- PROFILE:STATS:START -->80 stars, 10 forks across public projects<!-- PROFILE:STATS:END -->.
 
 My apps: [Tivano](https://github.com/elijah7x/tivano) is a native macOS workspace for coding agents, [Token Taken](https://github.com/elijah7x/token-taken) tracks token usage in a minimal macOS Liquid Glass dashboard, [Turna](https://github.com/elijah7x/turna) switches Claude, Codex, and Antigravity quotas from the menu bar, and [Tivano Windows](https://github.com/elijah7x/tivano-windows) brings Tivano to Windows. For Obsidian, I maintain three minimalist themes: [Opendian](https://github.com/elijah7x/theme-opendian), [H2 OS](https://github.com/elijah7x/theme-h2os), and [Folio](https://github.com/elijah7x/theme-folio).
 
